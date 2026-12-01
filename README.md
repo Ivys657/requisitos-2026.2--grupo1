@@ -112,3 +112,16 @@ As telas utilizam dados fictícios e representam comportamentos previstos nos re
 - `docs/09-revisao-consistencia.md` — Revisão de consistência entre requisitos e UML.
 - `docs/casos-de-uso/` — Especificações dos casos de uso.
 - `docs/prototipos/` — Materiais de apoio à prototipagem.
+
+## Sprint 3 — Pitch Final (M3)
+
+**Período:** 24/11 a 30/11/2026  
+**Apresentação final:** 01/12/2026
+
+A Sprint 3 reúne os slides, o roteiro e o ensaio do pitch. A apresentação mostra a evolução do projeto nas três sprints e demonstra uma prova publicada pelo Gestor Acadêmico e resolvida pelo Aluno no protótipo HTML.
+
+- [#17 — Criar slides do pitch](https://github.com/Ivys657/requisitos-2026.2--grupo1/issues/17)
+- [#18 — Definir storytelling](https://github.com/Ivys657/requisitos-2026.2--grupo1/issues/18)
+- [#19 — Ensaiar apresentação](https://github.com/Ivys657/requisitos-2026.2--grupo1/issues/19)
+
+[Acompanhar o marco M3 — Pitch](https://github.com/Ivys657/requisitos-2026.2--grupo1/milestone/3)
