@@ -1,8 +1,6 @@
 flowchart LR
     EST([Estudante])
-    PRO([Professor])
-    COO([Coordenador])
-    ADM([Administrador])
+    GST([Gestor Acadêmico])
 
     subgraph SIS[Sistema ENADE Prep]
         UC01((UC01 Cadastrar-se))
@@ -29,15 +27,15 @@ flowchart LR
     EST --- UC06
     EST --- UC07
     EST --- UC08
-    PRO --- UC02
-    PRO --- UC11
-    PRO --- UC08
-    COO --- UC02
-    COO --- UC12
-    ADM --- UC02
-    ADM --- UC10
-    ADM --- UC13
-    ADM --- UC14
+    EST --- UC09
+    GST --- UC02
+    GST --- UC09
+    GST --- UC11
+    GST --- UC08
+    GST --- UC12
+    GST --- UC10
+    GST --- UC13
+    GST --- UC14
 
     UC02 -. "«extend»" .-> UC09
     UC04 -. "«include»" .-> UC06

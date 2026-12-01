@@ -16,7 +16,7 @@ O ENADE é componente curricular obrigatório e indicador fundamental da qualida
 As questões do ENADE são públicas (portal do INEP), porém dispersas em PDFs, sem comentários, filtros ou métricas.
 
 ## 1.3 Sentença de posicionamento do produto
-**Para** estudantes de graduação que realizarão o ENADE, **que** precisam se preparar com material organizado e feedback, **o** ENADE Prep **é uma** plataforma web/mobile de questões comentadas **que** oferece banco de questões filtrável, simulados cronometrados, gabaritos comentados e estatísticas de desempenho. **Diferentemente de** plataformas genéricas de concursos (ex.: QConcursos, Estuda.com), **nosso produto** é focado no ENADE, integrado ao contexto universitário e com visão para coordenações e professores.
+**Para** estudantes de graduação que realizarão o ENADE, **que** precisam se preparar com material organizado e feedback, **o** ENADE Prep **é uma** plataforma web/mobile de questões comentadas **que** oferece banco de questões filtrável, simulados cronometrados, gabaritos comentados e estatísticas de desempenho. **Diferentemente de** plataformas genéricas de concursos (ex.: QConcursos, Estuda.com), **nosso produto** é focado no ENADE, integrado ao contexto universitário e com um painel de gestão acadêmica.
 
 ## 1.4 Objetivos do produto
 1. Centralizar as questões do ENADE organizadas por ano, curso/área e componente (formação geral e conhecimento específico).
@@ -24,11 +24,11 @@ As questões do ENADE são públicas (portal do INEP), porém dispersas em PDFs,
 3. Fornecer gabarito comentado para compreensão dos conceitos.
 4. Oferecer estatísticas de desempenho por área de conhecimento.
 5. Promover aprendizado colaborativo via fórum por questão.
-6. Apoiar coordenações e professores no acompanhamento do desempenho.
+6. Apoiar o Gestor Acadêmico no acompanhamento do desempenho agregado e no apoio pedagógico.
 
 ## 1.5 Escopo
 **Dentro do escopo (versão inicial)**
-- Banco de questões · Simulados cronometrados · Gabarito comentado · Estatísticas de desempenho · Fórum de discussão · Cadastro e autenticação (estudantes e administradores).
+- Banco de questões · Simulados cronometrados · Gabarito comentado · Estatísticas de desempenho · Fórum de discussão · Cadastro de estudantes · Autenticação de Estudantes e Gestores Acadêmicos.
 
 **Fora do escopo (nesta fase)**
 - Implementação de código (projeto conceitual).
@@ -36,13 +36,11 @@ As questões do ENADE são públicas (portal do INEP), porém dispersas em PDFs,
 - Integração com sistemas acadêmicos institucionais (candidata a versões futuras).
 - Aplicativos nativos separados (adotar web responsiva/PWA ou mobile como visão futura).
 
-## 1.6 Usuários e partes interessadas (resumo)
+## 1.6 Perfis de acesso
 | Perfil | Necessidade principal |
 |--------|----------------------|
 | Estudante | Estudar com questões organizadas, simular a prova e acompanhar evolução |
-| Professor | Contribuir com comentários e apoiar pedagogicamente |
-| Coordenação de curso | Acompanhar desempenho agregado dos estudantes |
-| Administrador | Manter questões, usuários e moderação |
+| Gestor Acadêmico | Gerenciar questões e contas, escrever comentários pedagógicos, acompanhar desempenho agregado do curso e participar do fórum e da moderação |
 
 Detalhamento em [02-stakeholders.md](02-stakeholders.md).
 

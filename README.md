@@ -25,6 +25,8 @@ Entre as funcionalidades propostas estão:
 
 A primeira sprint contempla a elicitação de requisitos, a definição das funcionalidades e a modelagem UML inicial.
 
+**Perfis do sistema:** Estudante e Gestor Acadêmico. A gestão reúne questões, comentários pedagógicos, desempenho agregado dos cursos autorizados, fórum e moderação e gestão de contas. Consulte o [SRS](docs/08-srs-sprint2.md#22-perfis-de-usuários).
+
 **Elicitação exploratória:** foi documentada uma simulação de entrevista com o perfil de professor da área de TI, utilizada para levantar hipóteses de necessidades e relacioná-las aos requisitos do projeto. A validação com stakeholders reais permanece pendente.
 
 ### Documentação

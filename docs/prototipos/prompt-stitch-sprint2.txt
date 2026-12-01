@@ -2,7 +2,7 @@ Crie um PROTÓTIPO NAVEGÁVEL E CLICÁVEL (não um sistema backend) do produto c
 
 ESTILO: interface acadêmica, limpa, acessível, fundo claro, azul-marinho, azul suave para realces, alto contraste, feedback e estados vazios, menus e breadcrumbs coerentes. Desktop primeiro, versão mobile responsiva. Todo botão primário dos fluxos listados precisa navegar para outra tela/estado e oferecer “Voltar”. Sem marcas institucionais oficiais.
 
-PERFIS: Estudante, Professor, Coordenador e Administrador (apenas quatro perfis). Painéis próprios conforme perfil. O administrador também modera, sem quinto perfil.
+PERFIS: Estudante e Gestor Acadêmico, um perfil por conta. O cadastro público atribui Estudante. O Gestor Acadêmico reúne as operações de gestão em um único painel.
 
 TELAS CONECTADAS:
 - Login (UC02): e-mail/senha, Entrar, Cadastrar, Esqueci senha; erros, conta desativada e estado de BLOQUEIO TEMPORÁRIO após 5 falhas consecutivas. NÃO inventar duração do bloqueio.
@@ -18,10 +18,10 @@ TELAS CONECTADAS:
 - Resultado e revisão do simulado (UC05, UC06): nota em percentual, mesmo peso por questão, não respondidas contabilizadas como erradas, acertos divididos por formação geral e específica; revisão e link para Meu desempenho.
 - Meu desempenho (UC07): gráficos e histórico individuais, sem navegação a dados de outros estudantes e com estado de ausência de histórico.
 - Fórum por questão (UC08): listar tópicos, abrir tópico, responder, denunciar informando motivo, confirmação, sinal visual de notificação ao autor do tópico e estado de publicação automaticamente OCULTA após 3 denunciantes DIFERENTES; notificações apenas simuladas.
-- Área do Professor (UC11): encontrar questão e criar/editar comentário pedagógico, bloqueio de usuários não autorizados.
-- Painel do Coordenador (UC12): SOMENTE resultados AGREGADOS e ANONIMIZADOS do seu curso, sem nomes/matrículas/notas individuais. Exibir aviso de dados insuficientes e OCULTAR estatísticas se o grupo tiver menos de 5 estudantes; mostrar exemplo com 12 estudantes.
-- Administração de Questões (UC10): listagem, novo, editar, importar (simulada), desativar; ano/edição, curso/área, componente obrigatórios. Desativada não vai a novas buscas e históricos são preservados.
-- Administração de Usuários (UC14): ativar, desativar, mudar ÚNICO perfil principal; desativar não é apagar dados definitivamente.
+- Questões e gabaritos do Gestor Acadêmico (UC11): encontrar questão e criar/editar comentário pedagógico, bloqueio de usuários não autorizados.
+- Desempenho do curso do Gestor Acadêmico (UC12): SOMENTE resultados AGREGADOS e ANONIMIZADOS dos cursos autorizados, sem nomes/matrículas/notas individuais. Exibir aviso de dados insuficientes e OCULTAR estatísticas se o grupo tiver menos de 5 estudantes; mostrar exemplo com 12 estudantes.
+- Questões do Gestor Acadêmico (UC10): listagem, novo, editar, importar (simulada), desativar; ano/edição, curso/área, componente obrigatórios. Desativada não vai a novas buscas e históricos são preservados.
+- Usuários do Gestor Acadêmico (UC14): ativar, desativar, mudar ÚNICO perfil principal; desativar não é apagar dados definitivamente.
 - Moderação (UC13): denúncias, contagem de denunciantes distintos, publicação ocultada automaticamente após 3 denúncias de contas diferentes, decisão Manter/Ocultar/Remover.
 
 FLUXOS OBRIGATORIAMENTE NAVEGÁVEIS:
@@ -29,7 +29,7 @@ A) Login → Criar conta → Confirmar cadastro → Login → Painel estudante.
 B) Painel → Banco de questões → Filtrar → Abrir questão → Responder → Gabarito comentado → Voltar.
 C) Painel → Configurar simulado → Simulado ativo → Finalizar → Resultado → Revisão → Meu desempenho.
 D) Fórum → Abrir tópico → Responder → Notificação ilustrativa / Denunciar → Confirmação.
-E) Administração → Gerenciar questões → Editar → Salvar → Lista; Administração → Moderação → Decisão.
-F) Login (perfil Coordenador) → Desempenho agregado → Estado “menos de 5 estudantes”.
+E) Gestor Acadêmico → Gerenciar questões → Editar → Salvar → Lista. Gestor Acadêmico → Moderação → Decisão.
+F) Login (perfil Gestor Acadêmico) → Desempenho agregado → Estado “menos de 5 estudantes”.
 
-Não mostrar um UC15 definitivo de indicadores administrativos sem aprovação do grupo. Se precisar de área inicial administrativa, use apenas atalhos para Gerenciar questões, Gerenciar usuários e Moderação (UC10/UC14/UC13). Todos os dados e as interações são DEMONSTRAÇÕES do protótipo. Entregar telas conectadas e visualizáveis em modo de reprodução/navegação.
+Não mostrar um UC15 definitivo de indicadores administrativos sem aprovação do grupo. No painel do Gestor Acadêmico, inclua atalhos para Questões e gabaritos, Desempenho do curso, Fórum e moderação e Usuários (UC08, UC10–UC14). Todos os dados e as interações são DEMONSTRAÇÕES do protótipo. Entregar telas conectadas e visualizáveis em modo de reprodução/navegação.

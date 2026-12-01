@@ -2,6 +2,8 @@
 
 Ferramenta escolhida: **Google Stitch** (ou exportação para Figma, se necessária).
 
+Os dois perfis de acesso são Estudante e Gestor Acadêmico. As telas de gestão pertencem ao mesmo painel.
+
 ## Como usar
 
 1. Revisar o SRS e os casos de uso; ajustar pendências antes da versão final.
@@ -29,9 +31,9 @@ Ferramenta escolhida: **Google Stitch** (ou exportação para Figma, se necessá
 | Simulado / resultado | UC05 |
 | Meu desempenho | UC07 |
 | Fórum | UC08 |
-| Área do professor | UC11 |
-| Coordenador | UC12 |
-| Moderação | UC13 |
-| Administração | UC10, UC14 |
+| Gestor Acadêmico — Questões e gabaritos | UC10, UC11 |
+| Gestor Acadêmico — Desempenho do curso | UC12 |
+| Gestor Acadêmico — Fórum e moderação | UC08, UC13 |
+| Gestor Acadêmico — Usuários | UC14 |
 
 **Nota:** RF24 (indicadores administrativos) exige decisão de modelagem; não o considerar coberto sem correspondente UC.

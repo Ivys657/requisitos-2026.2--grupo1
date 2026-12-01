@@ -1,13 +1,14 @@
 # 2. Identificação de Stakeholders
 
 ## 2.1 Lista de stakeholders
+Os perfis de acesso são Estudante e Gestor Acadêmico. Professores, coordenações e administradores seguem identificados como partes interessadas por suas responsabilidades institucionais. As atividades que desempenham na plataforma ficam reunidas no perfil Gestor Acadêmico.
 | ID | Stakeholder | Tipo | Papel / interesse | Expectativas principais | Influência | Interesse |
 |----|-------------|------|-------------------|-------------------------|-----------|-----------|
 | SH01 | Estudantes concluintes | Usuário primário | Preparar-se para o ENADE | Questões organizadas, simulados, feedback, facilidade de uso | Média | Alto |
 | SH02 | Estudantes de outros semestres | Usuário secundário | Prática antecipada | Acesso ao banco e ao fórum | Baixa | Médio |
-| SH03 | Professores | Usuário / colaborador | Comentar questões e apoiar pedagogicamente | Ferramenta simples para comentar e responder dúvidas | Média | Médio |
+| SH03 | Professores | Colaborador pedagógico | Comentar questões e apoiar pedagogicamente | Ferramenta simples para comentar e responder dúvidas | Média | Médio |
 | SH04 | Coordenações de curso | Cliente / patrocinador interno | Acompanhar desempenho dos cursos | Relatórios agregados, indicadores por área | Alta | Alto |
-| SH05 | Administradores do sistema | Usuário operacional | Gerir questões, usuários e moderação | Painel administrativo, controle de conteúdo | Alta | Alto |
+| SH05 | Administradores do sistema | Responsável operacional | Gerir questões, usuários e moderação | Painel administrativo, controle de conteúdo | Alta | Alto |
 | SH06 | Instituição (Unifor) / NDE | Patrocinador | Melhorar indicadores de qualidade | Aderência institucional, impacto no desempenho | Alta | Médio |
 | SH07 | INEP | Fonte externa | Publica as provas e microdados | Respeito aos termos de uso do conteúdo | Alta (externa) | Baixo |
 | SH08 | Equipe do projeto (Grupo 1) | Desenvolvedor / analista | Especificar o sistema | Requisitos claros e viáveis | Alta | Alto |

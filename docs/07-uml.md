@@ -8,27 +8,25 @@
 | Ator | Descrição |
 |------|-----------|
 | Estudante | Usuário que estuda, responde questões, faz simulados e participa do fórum |
-| Professor | Comenta questões e apoia pedagogicamente |
-| Coordenador | Acompanha desempenho agregado do curso |
-| Administrador | Gerencia questões, usuários e moderação |
+| Gestor Acadêmico | Gerencia questões e contas, comenta questões, consulta desempenho agregado dos cursos autorizados, participa do fórum e modera conteúdo |
 
 ### Casos de uso
 | ID | Caso de uso | Ator(es) | Requisitos |
 |----|-------------|----------|-----------|
 | UC01 | Cadastrar-se | Estudante | RF01 |
-| UC02 | Autenticar-se | Todos | RF02, RF04 |
+| UC02 | Autenticar-se | Estudante, Gestor Acadêmico | RF02, RF04 |
 | UC03 | Consultar e filtrar questões | Estudante | RF05, RF06 |
 | UC04 | Responder questão | Estudante | RF07 |
 | UC05 | Realizar simulado cronometrado | Estudante | RF12–RF15 |
 | UC06 | Ver gabarito comentado | Estudante | RF10 |
 | UC07 | Ver estatísticas de desempenho | Estudante | RF16, RF17 |
-| UC08 | Participar do fórum da questão | Estudante, Professor | RF19, RF20, RF22 |
-| UC09 | Recuperar senha | Todos | RF03 |
-| UC10 | Gerenciar questões | Administrador | RF09 |
-| UC11 | Comentar questão | Professor | RF11 |
-| UC12 | Acompanhar desempenho agregado | Coordenador | RF18 |
-| UC13 | Moderar fórum | Administrador | RF21 |
-| UC14 | Gerenciar usuários | Administrador | RF23 |
+| UC08 | Participar do fórum da questão | Estudante, Gestor Acadêmico | RF19, RF20, RF22 |
+| UC09 | Recuperar senha | Estudante, Gestor Acadêmico | RF03 |
+| UC10 | Gerenciar questões | Gestor Acadêmico | RF09 |
+| UC11 | Comentar questão | Gestor Acadêmico | RF11 |
+| UC12 | Acompanhar desempenho agregado | Gestor Acadêmico | RF18 |
+| UC13 | Moderar fórum | Gestor Acadêmico | RF21 |
+| UC14 | Gerenciar usuários | Gestor Acadêmico | RF23 |
 
 ![Diagrama UML de Casos de Uso](diagramas/casos-de-uso.svg)
 

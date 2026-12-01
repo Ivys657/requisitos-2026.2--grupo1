@@ -6,6 +6,8 @@ Este diretório reúne **oito wireframes de baixa fidelidade** para documentar a
 
 Os wireframes são **representações estáticas**, em tons de cinza, destinadas à documentação da estrutura de interface. O protótipo navegável está disponível separadamente no Google Stitch: <https://stitch.google.com/preview/14068087734489227764>.
 
+As imagens são registros da versão inicial da Sprint 2. Rótulos anteriores de funções institucionais devem ser interpretados de acordo com o modelo de dois perfis do [SRS](../../08-srs-sprint2.md#22-perfis-de-usuários). No modelo atual, o Gestor Acadêmico reúne as operações de gestão.
+
 ## Telas e rastreabilidade
 
 | Nº | Tela | Casos de uso relacionados (referência inicial) |
@@ -17,7 +19,7 @@ Os wireframes são **representações estáticas**, em tons de cinza, destinadas
 | 05 | [Simulado cronometrado](05-simulado.png) | UC05 |
 | 06 | [Resultados e desempenho](06-resultado-desempenho.png) | UC06, UC07 |
 | 07 | [Fórum de discussão](07-forum.png) | UC08, UC11, UC13 |
-| 08 | [Painel de administração e coordenação](08-painel-coordenacao.png) | UC10, UC12, UC14 |
+| 08 | [Gestão acadêmica (wireframe original)](08-painel-coordenacao.png) | UC10, UC12, UC14 |
 
 ## Observações
 

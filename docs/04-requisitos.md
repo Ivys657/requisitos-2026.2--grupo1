@@ -9,7 +9,7 @@
 | ID | Requisito | Prior. | Origem |
 |----|-----------|--------|--------|
 | RF01 | O sistema deve permitir o cadastro de estudantes com nome, e-mail, curso e senha | M | P |
-| RF02 | O sistema deve autenticar usuários (estudante, professor, coordenador, administrador) por e-mail e senha | M | P |
+| RF02 | O sistema deve autenticar usuários (Estudante ou Gestor Acadêmico) por e-mail e senha | M | P |
 | RF03 | O sistema deve permitir a recuperação de senha por e-mail | S | E |
 | RF04 | O sistema deve aplicar controle de acesso por perfil | M | P |
 
@@ -20,13 +20,13 @@
 | RF06 | O sistema deve permitir buscar e filtrar questões por ano, curso, componente e palavra-chave | M | E |
 | RF07 | O estudante deve poder responder uma questão e receber o resultado imediato | M | E |
 | RF08 | O estudante deve poder favoritar e marcar questões para revisão | C | E |
-| RF09 | O administrador deve poder cadastrar, editar, desativar e importar questões | M | P |
+| RF09 | O Gestor Acadêmico deve poder cadastrar, editar, desativar e importar questões | M | P |
 
 ### Gabarito Comentado
 | ID | Requisito | Prior. | Origem |
 |----|-----------|--------|--------|
 | RF10 | O sistema deve exibir o gabarito oficial e a explicação detalhada de cada questão após a resposta | M | P |
-| RF11 | Professores devem poder cadastrar e editar comentários nas questões | S | E |
+| RF11 | O Gestor Acadêmico deve poder cadastrar e editar comentários nas questões | S | E |
 
 ### Simulados
 | ID | Requisito | Prior. | Origem |
@@ -41,21 +41,21 @@
 |----|-----------|--------|--------|
 | RF16 | O sistema deve exibir ao estudante seu desempenho por área de conhecimento com gráficos | M | P |
 | RF17 | O sistema deve exibir a evolução do desempenho ao longo do tempo | S | E |
-| RF18 | O coordenador deve visualizar desempenho agregado e anonimizado por curso | S | E |
+| RF18 | O Gestor Acadêmico deve poder visualizar o desempenho agregado e anonimizado dos cursos autorizados | S | E |
 
 ### Fórum
 | ID | Requisito | Prior. | Origem |
 |----|-----------|--------|--------|
 | RF19 | O sistema deve oferecer um fórum de discussão por questão (criar tópico, responder) | M | P |
 | RF20 | Usuários devem poder denunciar conteúdo inadequado | S | E |
-| RF21 | Administradores/moderadores devem poder ocultar ou remover conteúdo | M | P |
+| RF21 | O Gestor Acadêmico deve poder ocultar ou remover conteúdo | M | P |
 | RF22 | O sistema deve notificar o usuário sobre respostas aos seus tópicos | C | E |
 
-### Administração
+### Gestão acadêmica
 | ID | Requisito | Prior. | Origem |
 |----|-----------|--------|--------|
-| RF23 | O administrador deve gerenciar usuários (ativar, desativar, alterar perfil) | M | P |
-| RF24 | O administrador deve consultar indicadores de uso da plataforma | C | P |
+| RF23 | O Gestor Acadêmico deve gerenciar usuários (ativar, desativar, alterar perfil) | M | P |
+| RF24 | O Gestor Acadêmico deve consultar indicadores de uso da plataforma | C | P |
 
 ## 4.2 Requisitos Não Funcionais (ISO/IEC 25010)
 | ID | Categoria | Requisito | Medida / critério | Prior. |

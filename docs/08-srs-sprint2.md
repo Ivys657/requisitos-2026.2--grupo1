@@ -5,7 +5,7 @@
 
 **Referência de estrutura:** IEEE 830 (organização adaptada ao enunciado da disciplina)
 
-**Versão:** 0.2 — revisão para validação pela equipe
+**Versão:** 0.3 — consolidação dos perfis de acesso
 
 **Estado:** especificação e prototipagem; o sistema não está implementado
 
@@ -14,7 +14,7 @@
 Especificar funções, restrições, regras de negócio e comportamentos esperados do Sistema de Apoio ao ENADE. O documento liga necessidades identificadas ou propostas, requisitos funcionais e não funcionais, regras de negócio, diagramas UML e especificações de casos de uso. Serve de base para a revisão de consistência e para os protótipos navegáveis da Sprint 2.
 
 ### 1.2 Escopo do produto
-Plataforma web **proposta** para apoiar a preparação de estudantes para o ENADE, reunindo questões, resolução individual, simulados cronometrados, gabaritos comentados e acompanhamento do desempenho. Professores poderão complementar questões com comentários pedagógicos; coordenadores poderão consultar indicadores agregados de seus cursos; administradores poderão gerir questões, usuários e conteúdo do fórum.
+Plataforma web **proposta** para apoiar a preparação de estudantes para o ENADE, reunindo questões, resolução individual, simulados cronometrados, gabaritos comentados e acompanhamento do desempenho. O Gestor Acadêmico poderá complementar questões com comentários pedagógicos, consultar indicadores agregados dos cursos autorizados e gerenciar questões, contas e conteúdo do fórum.
 
 Nesta entrega, são produzidas **especificações e interfaces de demonstração**, não a implementação de um sistema de produção.
 
@@ -56,14 +56,12 @@ Aplicação web planejada para desktop e dispositivos móveis. Protótipos podem
 | Perfil | Responsabilidade principal |
 |---|---|
 | Estudante | Consultar e responder questões; realizar simulados; acompanhar desempenho; participar do fórum |
-| Professor | Inserir ou editar comentários pedagógicos em questões, conforme autorização; participar do fórum |
-| Coordenador | Consultar resultados agregados e anonimizados do curso autorizado |
-| Administrador | Gerenciar questões, usuários e moderação do fórum |
+| Gestor Acadêmico | Gerenciar questões e comentários pedagógicos, consultar resultados agregados e anonimizados dos cursos autorizados, participar e moderar o fórum e gerenciar contas |
 
-A regra **RN01** estabelece um único perfil principal por usuário. O administrador exerce as funções de moderação previstas no modelo atual; não se pressupõe um quinto perfil independente.
+A regra **RN01** estabelece um único perfil principal por usuário. O Gestor Acadêmico reúne as funções pedagógicas, de coordenação e de administração, incluindo a moderação. O cadastro público atribui o perfil Estudante.
 
 ### 2.3 Funções principais
-Cadastro e autenticação; banco de questões; respostas e gabaritos; simulados; desempenho; fórum; administração.
+Cadastro e autenticação; banco de questões; respostas e gabaritos; simulados; desempenho; fórum; gestão acadêmica.
 
 ### 2.4 Ambiente operacional
 Navegadores atuais em computadores e dispositivos móveis, de acordo com RNF03 e RNF13. A infraestrutura concreta do produto não está implementada nesta etapa.
@@ -81,12 +79,12 @@ Navegadores atuais em computadores e dispositivos móveis, de acordo com RNF03 e
 
 ## 3. Requisitos específicos
 ### 3.1 Requisitos funcionais
-A relação abaixo resume os requisitos da P1. A redação integral, prioridade e origem devem permanecer em [`04-requisitos.md`](04-requisitos.md).
+A relação abaixo resume os requisitos do projeto, com os perfis atualizados. A redação integral, prioridade e origem devem permanecer em [`04-requisitos.md`](04-requisitos.md).
 
 | ID | Requisito resumido |
 |---|---|
 | RF01 | Cadastrar estudantes com nome, e-mail, curso e senha |
-| RF02 | Autenticar estudantes, professores, coordenadores e administradores |
+| RF02 | Autenticar usuários dos perfis Estudante e Gestor Acadêmico |
 | RF03 | Recuperar senha por e-mail |
 | RF04 | Aplicar controle de acesso por perfil |
 | RF05 | Exibir questões organizadas por ano, curso/área e componente |
@@ -95,17 +93,17 @@ A relação abaixo resume os requisitos da P1. A redação integral, prioridade 
 | RF08 | Favoritar questões e marcá-las para revisão |
 | RF09 | Administrar questões: cadastrar, editar, desativar e importar |
 | RF10 | Exibir gabarito e explicação após resposta ou finalização do simulado |
-| RF11 | Permitir que professores autorizados cadastrem ou editem comentários pedagógicos |
+| RF11 | Permitir que o Gestor Acadêmico cadastre ou edite comentários pedagógicos |
 | RF12 | Gerar simulado por curso, componente e quantidade de questões |
 | RF13 | Cronometrar o simulado e encerrar ao fim do tempo |
 | RF14 | Retomar simulado após queda de conexão dentro da tolerância definida |
 | RF15 | Exibir nota, acertos por área e revisão de questões ao finalizar |
 | RF16 | Exibir desempenho individual por área em gráficos |
 | RF17 | Exibir evolução do desempenho ao longo do tempo |
-| RF18 | Exibir desempenho agregado e anonimizado por curso para coordenadores |
+| RF18 | Exibir desempenho agregado e anonimizado dos cursos autorizados ao Gestor Acadêmico |
 | RF19 | Oferecer fórum por questão com tópicos e respostas |
 | RF20 | Permitir denúncias de conteúdo inadequado |
-| RF21 | Permitir que administradores ocultem ou removam conteúdo |
+| RF21 | Permitir que o Gestor Acadêmico oculte ou remova conteúdo |
 | RF22 | Notificar respostas a tópicos do usuário |
 | RF23 | Administrar contas: ativar, desativar e alterar perfil |
 | RF24 | Consultar indicadores administrativos de uso |
@@ -166,7 +164,7 @@ As 18 regras completas estão em [`05-regras-de-negocio.md`](05-regras-de-negoci
 
 - **RN10 — desempenho individual:** um estudante não acessa estatísticas de outro.
 
-- **RN11 — agregação:** coordenador vê apenas dados anonimizados do seu curso e agrupamentos com **mínimo de cinco estudantes**.
+- **RN11 — agregação:** o Gestor Acadêmico vê apenas dados agregados e anonimizados de cursos autorizados e agrupamentos com **mínimo de cinco estudantes**.
 
 - **RN13 — denúncias:** conteúdo denunciado por **três usuários diferentes** fica oculto até revisão da moderação.
 
@@ -185,7 +183,7 @@ A prototipagem deve representar as transições entre as telas, com dados fictí
 
 4. **Desempenho e fórum:** Painel → Gráficos / Histórico; Questão → Tópicos → Resposta / Denúncia.
 
-5. **Perfis institucionais:** Professor → Comentários; Coordenador → Painel agregado; Administrador → Questões / Usuários / Moderação.
+5. **Gestão acadêmica:** Gestor Acadêmico → Questões e gabaritos / Desempenho do curso / Fórum e moderação / Usuários.
 
 **Elementos de interface a verificar:** mensagens de campos obrigatórios, e-mail duplicado, credenciais inválidas, bloqueio após cinco tentativas, nenhuma questão encontrada, tempo esgotado, simulado interrompido, gabarito indisponível antes da resposta, ausência de dados e resultados agregados com menos de cinco estudantes.
 
@@ -201,7 +199,7 @@ Exemplos de critérios de aceite para inspeção do protótipo:
 | UC03 | Filtros produzem lista e estado vazio; itens desativados não são exibidos |
 | UC05 | Simulado prevê configuração, cronômetro, encerramento, revisão e cenário de retomada |
 | UC08 | Fórum prevê criação de tópico, resposta, denúncia e estado de ocultação |
-| UC12 | Painel do coordenador não exibe dados individuais nem agrupamentos com menos de cinco estudantes |
+| UC12 | Painel do Gestor Acadêmico não exibe dados individuais nem agrupamentos com menos de cinco estudantes |
 
 Esses são critérios de **inspeção do protótipo**, não prova de conformidade do software em produção.
 
@@ -228,3 +226,4 @@ Consultar também [`09-revisao-consistencia.md`](09-revisao-consistencia.md).
 |---|---|
 | 0.1 | Esqueleto inicial do SRS para Sprint 2 |
 | 0.2 | Rastreabilidade UC–RF–RN, pontos de validação, critérios para prototipagem e pendências explícitas |
+| 0.3 | Estudante e Gestor Acadêmico como os dois perfis de acesso, conforme orientação do professor da disciplina |

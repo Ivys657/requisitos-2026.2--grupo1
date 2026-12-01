@@ -7,9 +7,7 @@ skinparam shadowing false
 title Sistema de Apoio ao ENADE - Casos de Uso
 
 actor "Estudante" as EST
-actor "Professor" as PRO
-actor "Coordenador" as COO
-actor "Administrador" as ADM
+actor "Gestor Acadêmico" as GST
 
 rectangle "Sistema de Apoio ao ENADE" {
     usecase "UC01\nCadastrar-se" as UC01
@@ -38,19 +36,15 @@ EST -- UC07
 EST -- UC08
 EST -- UC09
 
-PRO -- UC02
-PRO -- UC08
-PRO -- UC09
-PRO -- UC11
+GST -- UC02
+GST -- UC08
+GST -- UC09
+GST -- UC11
 
-COO -- UC02
-COO -- UC09
-COO -- UC12
+GST -- UC12
 
-ADM -- UC02
-ADM -- UC09
-ADM -- UC10
-ADM -- UC13
-ADM -- UC14
+GST -- UC10
+GST -- UC13
+GST -- UC14
 
 @enduml

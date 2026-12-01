@@ -16,19 +16,19 @@
 | Resultado/revisão do simulado | UC05, UC06 | RF15, RF10 | RN08: pesos iguais; não respondidas erradas |
 | Desempenho individual | UC07 | RF16, RF17 | RN10 |
 | Fórum/tópico/resposta/denúncia/notificação | UC08 | RF19, RF20, RF22 | RN12; RN13: 3 denunciantes diferentes |
-| Área do professor/comentário | UC11 | RF11 | RN14 |
-| Desempenho agregado/insuficiente | UC12 | RF18 | RN11: grupos com no mínimo 5 estudantes |
-| Admin questões/editar/desativar/importar | UC10 | RF09 | RN03–RN05, RN17 |
-| Admin moderação | UC13 | RF21 | RN13 |
-| Admin usuários | UC14 | RF23, RF04 | RN01 |
-| Admin indicadores de uso (opcional) | UC15 PROPOSTO | RF24 | Não incorporar como aprovado sem revisão |
+| Gestor Acadêmico — comentário pedagógico | UC11 | RF11 | RN14 |
+| Gestor Acadêmico — desempenho agregado/insuficiente | UC12 | RF18 | RN11: grupos com no mínimo 5 estudantes |
+| Gestor Acadêmico — questões/editar/desativar/importar | UC10 | RF09 | RN03–RN05, RN17 |
+| Gestor Acadêmico — moderação | UC13 | RF21 | RN13 |
+| Gestor Acadêmico — usuários | UC14 | RF23, RF04 | RN01 |
+| Gestor Acadêmico — indicadores de uso (opcional) | UC15 PROPOSTO | RF24 | Não incorporar como aprovado sem revisão |
 
 ## Fluxos navegáveis mínimos
 
 1. **Acesso:** Login → Cadastro → Confirmação → Login → Painel do estudante.
 2. **Questões:** Painel → Banco de questões → Filtro → Questão → Responder → Gabarito → Banco.
 3. **Simulados:** Painel → Configurar simulado → Simulado ativo → (interrupção/retomada) → Resultado → Revisão → Desempenho.
-4. **Fórum:** Questão → Fórum → Responder/Denunciar → Confirmação → Fórum; fluxo de moderação no painel do administrador.
-5. **Perfis:** Painel de professor → Comentário; Coordenador → Indicadores agregados; Admin → Questões / Moderação / Usuários.
+4. **Fórum:** Questão → Fórum → Responder/Denunciar → Confirmação → Fórum; fluxo de moderação no painel do Gestor Acadêmico.
+5. **Gestão acadêmica:** Login como Gestor Acadêmico → Painel único → Questões e gabaritos / Desempenho do curso / Fórum e moderação / Usuários.
 
 **Atenção:** telas navegáveis e estados de erro demonstram especificação; não comprovam disponibilidade, criptografia, backup, desempenho ou segurança operacional.
