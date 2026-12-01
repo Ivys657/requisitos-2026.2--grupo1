@@ -155,3 +155,6 @@ As hipóteses levantadas estão alinhadas a funcionalidades já previstas no pro
 
 ### Decisões tomadas a partir das entrevistas
 - 
+
+
+**Leitura para a versão 1.0.** Professor e coordenação neste documento são papéis dos participantes da elicitação. No sistema, as operações correspondentes pertencem ao perfil Gestor Acadêmico.

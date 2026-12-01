@@ -5,7 +5,7 @@ skinparam shadowing false
 
 title Sistema de Apoio ao ENADE - Diagrama de Implantação
 
-node "Dispositivo do Usuário" as DEVICE <<device>> {
+node "Dispositivo do usuário: Aluno ou Gestor Acadêmico" as DEVICE <<device>> {
     node "Navegador Web / Mobile" as BROWSER <<executionEnvironment>>
 }
 
