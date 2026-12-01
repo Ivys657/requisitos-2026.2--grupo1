@@ -1,6 +1,8 @@
-Crie um protótipo NAVEGÁVEL (clicável) de uma PLATAFORMA WEB EDUCACIONAL RESPONSIVA chamada “Sistema de Apoio ao ENADE”. O objetivo é ajudar estudantes a encontrar questões de exames anteriores do ENADE, responder questões, consultar gabaritos comentados, realizar simulados cronometrados e acompanhar a evolução do desempenho. Não implemente backend real, autenticação real ou dados reais de estudantes: use apenas dados fictícios de demonstração.
+Crie um protótipo NAVEGÁVEL (clicável) de uma PLATAFORMA WEB EDUCACIONAL RESPONSIVA chamada “Sistema de Apoio ao ENADE”. O objetivo é ajudar alunos a encontrar questões de exames anteriores do ENADE, responder questões, consultar gabaritos comentados, realizar simulados cronometrados e acompanhar a evolução do desempenho. Não implemente backend real, autenticação real ou dados reais de alunos: use apenas dados fictícios de demonstração.
 
 Design: profissional, acadêmico e claro, em português brasileiro; fundo branco, azul-marinho como cor primária, azul claro para destaques, bom contraste; navegação lateral em desktop e compacta em mobile; formulários com rótulos explícitos; gráficos simples; estados vazios e feedback de erros; acessibilidade e consistência entre telas.
+
+Perfis de acesso: Aluno e Gestor Acadêmico. Reúna todas as operações de gestão no mesmo painel e use o perfil Aluno no cadastro público.
 
 Telas que devem existir e ficar ligadas por navegação:
 1. LOGIN (e-mail, senha, Entrar, Esqueci minha senha, Criar conta).
@@ -14,14 +16,16 @@ Telas que devem existir e ficar ligadas por navegação:
 9. RESULTADO DO SIMULADO (nota ilustrativa, acertos por área, Revisar questões, Meu desempenho).
 10. MEU DESEMPENHO (gráficos por área e evolução por período, sem dados reais).
 11. FÓRUM POR QUESTÃO (tópicos, respostas, Criar tópico, Denunciar conteúdo).
-12. ÁREA DO PROFESSOR (consultar questão e cadastrar comentário pedagógico).
-13. PAINEL DO COORDENADOR (indicadores AGREGADOS e ANONIMIZADOS por curso; nenhum nome/nota individual).
-14. ÁREA ADMINISTRATIVA (listar usuários, ativar/desativar/alterar perfil; gerenciar questões com cadastro, edição, desativação e importação simulada; fila de denúncias/moderação).
+12. GESTOR ACADÊMICO — COMENTÁRIOS PEDAGÓGICOS (consultar questão e cadastrar comentário pedagógico).
+13. GESTOR ACADÊMICO — DESEMPENHO DO CURSO (indicadores AGREGADOS e ANONIMIZADOS por curso autorizado; no mínimo cinco alunos por grupo; nenhum nome/nota individual).
+14. GESTOR ACADÊMICO — QUESTÕES, USUÁRIOS E MODERAÇÃO (listar usuários, ativar/desativar/alterar perfil; gerenciar questões com cadastro, edição, desativação e importação simulada; fila de denúncias/moderação).
 
 Vincule os principais botões entre telas, especialmente estes fluxos completos:
 A) Login → Painel → Banco de questões → Questão → Responder → Gabarito comentado → Painel.
 B) Painel → Novo simulado → Simulado em andamento → Resultado → Meu desempenho.
 C) Login → Cadastro → confirmação → Login.
-D) Área administrativa → Gerenciar questões → Editar questão → Salvar → listagem.
+D) Painel do Gestor Acadêmico → Gerenciar questões → Editar questão → Salvar → listagem.
 
 As interações são de DEMONSTRAÇÃO. Use nomes genéricos e dados fictícios. Nunca apresente os protótipos como um sistema já implementado. Inclua exemplos de feedback, validações e erros, e permita voltar às telas anteriores. A hierarquia curso/disciplina/conteúdo/material/questão está em validação: não crie procedimentos adicionais como definitivos sem aprovação.
+
+Provas preparatórias (UC15, RF25, RN19): Gestor Acadêmico → Provas → Criar prova com título, curso autorizado, duração e seleção de questões ativas → Salvar rascunho → Reabrir → Revisar → Publicar. O rascunho fica na gestão. A prova publicada aparece em Aluno → Simulados com os mesmos dados, junto de “Montar meu simulado”. Use “Revisão do Grupo 1” com três questões. Demonstre dois acertos, uma em branco e 66,7% no resultado. Conecte Resultado → Meu desempenho e Gabarito → Fórum da questão. Preserve somente duas entradas demonstrativas de perfil: Aluno e Gestor Acadêmico.

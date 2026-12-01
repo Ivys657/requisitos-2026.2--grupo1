@@ -7,7 +7,7 @@ skinparam shadowing false
 title Sistema de Apoio ao ENADE - Diagrama de Componentes
 
 package "Camada de Apresentação" {
-    component "Aplicação Web Responsiva" as WEB
+    component "Aplicação Web Responsiva\nAluno e Gestor Acadêmico" as WEB
     component "Interface Mobile / PWA" as MOB
 }
 
@@ -22,7 +22,7 @@ package "Camada de Aplicação" {
     component "Gabarito Comentado" as GAB
     component "Estatísticas" as EST
     component "Fórum e Moderação" as FOR
-    component "Administração" as ADM
+    component "Gestão Acadêmica" as ADM
     component "Notificações" as NOT
 }
 
@@ -54,6 +54,7 @@ GAB --> QST
 FOR --> QST
 FOR --> NOT
 ADM --> QST
+ADM --> SIM : Publicar provas do curso
 
 AUTH --> DB
 QST --> DB

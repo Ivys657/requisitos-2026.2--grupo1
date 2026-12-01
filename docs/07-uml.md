@@ -7,28 +7,27 @@
 ### Atores
 | Ator | Descrição |
 |------|-----------|
-| Estudante | Usuário que estuda, responde questões, faz simulados e participa do fórum |
-| Professor | Comenta questões e apoia pedagogicamente |
-| Coordenador | Acompanha desempenho agregado do curso |
-| Administrador | Gerencia questões, usuários e moderação |
+| Aluno | Usuário que estuda, responde questões, faz simulados e participa do fórum |
+| Gestor Acadêmico | Gerencia questões e contas, comenta questões, consulta desempenho agregado dos cursos autorizados, participa do fórum e modera conteúdo |
 
 ### Casos de uso
 | ID | Caso de uso | Ator(es) | Requisitos |
 |----|-------------|----------|-----------|
-| UC01 | Cadastrar-se | Estudante | RF01 |
-| UC02 | Autenticar-se | Todos | RF02, RF04 |
-| UC03 | Consultar e filtrar questões | Estudante | RF05, RF06 |
-| UC04 | Responder questão | Estudante | RF07 |
-| UC05 | Realizar simulado cronometrado | Estudante | RF12–RF15 |
-| UC06 | Ver gabarito comentado | Estudante | RF10 |
-| UC07 | Ver estatísticas de desempenho | Estudante | RF16, RF17 |
-| UC08 | Participar do fórum da questão | Estudante, Professor | RF19, RF20, RF22 |
-| UC09 | Recuperar senha | Todos | RF03 |
-| UC10 | Gerenciar questões | Administrador | RF09 |
-| UC11 | Comentar questão | Professor | RF11 |
-| UC12 | Acompanhar desempenho agregado | Coordenador | RF18 |
-| UC13 | Moderar fórum | Administrador | RF21 |
-| UC14 | Gerenciar usuários | Administrador | RF23 |
+| UC01 | Cadastrar-se | Aluno | RF01 |
+| UC02 | Autenticar-se | Aluno, Gestor Acadêmico | RF02, RF04 |
+| UC03 | Consultar e filtrar questões | Aluno | RF05, RF06 |
+| UC04 | Responder questão | Aluno | RF07; RF08 suplementar |
+| UC05 | Realizar simulado cronometrado | Aluno | RF12–RF15; RF25 para prova publicada |
+| UC06 | Ver gabarito comentado | Aluno | RF10 |
+| UC07 | Ver estatísticas de desempenho | Aluno | RF16, RF17 |
+| UC08 | Participar do fórum da questão | Aluno, Gestor Acadêmico | RF19, RF20, RF22 |
+| UC09 | Recuperar senha | Aluno, Gestor Acadêmico | RF03 |
+| UC10 | Gerenciar questões | Gestor Acadêmico | RF09 |
+| UC11 | Comentar questão | Gestor Acadêmico | RF11 |
+| UC12 | Acompanhar desempenho agregado | Gestor Acadêmico | RF18 |
+| UC13 | Moderar fórum | Gestor Acadêmico | RF21 |
+| UC14 | Gerenciar usuários | Gestor Acadêmico | RF23 |
+| UC15 | Gerenciar provas preparatórias | Gestor Acadêmico | RF25 |
 
 ![Diagrama UML de Casos de Uso](diagramas/casos-de-uso.svg)
 
@@ -36,11 +35,11 @@
 ### Especificação resumida — UC05 Realizar simulado cronometrado
 | Campo | Descrição |
 |-------|-----------|
-| Ator principal | Estudante |
-| Pré-condição | Estudante autenticado |
-| Fluxo principal | 1. Estudante escolhe curso, componente e quantidade de questões. 2. Sistema gera o simulado e inicia o cronômetro. 3. Estudante responde as questões. 4. Sistema salva cada resposta automaticamente. 5. Estudante finaliza ou o tempo se esgota. 6. Sistema calcula a nota e exibe resultado e revisão (UC06). |
+| Ator principal | Aluno |
+| Pré-condição | Aluno autenticado |
+| Fluxo principal | 1. Aluno seleciona uma prova publicada para seu curso ou configura um treino. 2. Sistema valida e inicia o simulado com cronômetro. 3. Aluno responde as questões. 4. Sistema salva cada resposta automaticamente. 5. Aluno finaliza ou o tempo se esgota. 6. Sistema calcula a nota e exibe resultado e revisão (UC06). |
 | Fluxos alternativos | A1. Conexão cai → sistema permite retomar em até 30 min (RN18). A2. Tempo esgota → encerramento automático (RN07). |
-| Pós-condição | Resultado registrado nas estatísticas do estudante |
+| Pós-condição | Resultado registrado nas estatísticas do aluno |
 | Regras | RN07, RN08, RN09, RN18 |
 
 ## 7.2 Diagrama de Componentes
@@ -56,7 +55,7 @@
 | Gabarito Comentado | Gabarito oficial e explicações | RF10, RF11 |
 | Estatísticas | Desempenho individual e agregado | RF16–RF18 |
 | Fórum e Moderação | Tópicos, respostas, denúncias | RF19–RF22 |
-| Administração | Gestão de questões e usuários | RF09, RF23, RF24 |
+| Gestão acadêmica | Provas preparatórias, questões e usuários | RF09, RF23, RF25; RF24 pendente |
 | Notificações | E-mails e avisos | RF03, RF22 |
 
 ## 7.3 Diagrama de Implantação

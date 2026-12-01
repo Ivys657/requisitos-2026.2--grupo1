@@ -1,6 +1,6 @@
 flowchart TB
     subgraph CLI[Camada de Apresentação]
-        WEB[Aplicação Web Responsiva]
+        WEB[Aplicação Web Responsiva<br/>Aluno e Gestor Acadêmico]
         MOB[Interface Mobile / PWA]
     end
 
@@ -13,7 +13,7 @@ flowchart TB
         GAB[Módulo de Gabarito Comentado]
         EST[Módulo de Estatísticas]
         FOR[Módulo de Fórum e Moderação]
-        ADM[Módulo de Administração]
+        ADM[Módulo de Gestão Acadêmica]
         NOT[Serviço de Notificações]
     end
 
@@ -43,6 +43,7 @@ flowchart TB
     FOR --> QST
     FOR --> NOT
     ADM --> QST
+    ADM -->|Publicar provas do curso| SIM
     AUTH --> DB
     QST --> DB
     SIM --> DB
